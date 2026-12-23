@@ -37,10 +37,10 @@ This project includes 12 SQL queries covering:
 - CTE and COALESCE
 - Stored Procedures
 - Window Functions (RANK)
+
+You can view all 12 SQL queries here:
+[View SQL Queries](./Accounts_Receivable_Sales_Analysis.sql)
   
 ## Project Presentation
 View the full SQL queries, outputs, and slides here: [Accounts Receivable and Sales Analysis (PDF)](ACCOUNTS_RECEIVABLE_AND_SALES_ANALYSIS_SQL_project_corrected%20(1).pdf)
 
-## SQL Queries
-You can view all 12 SQL queries used in this project here:
-[View SQL Queries](./Accounts_Receivable_Sales_Analysis.sql)
