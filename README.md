@@ -23,9 +23,24 @@ The analysis is built on a 4-table relational database:
 - **Payment Mode Breakdown:** **Cash** accounted for the highest collection (**₹17,91,800** across 18 payments), ahead of **UPI** (**₹12,86,800**) and **Bank** (**₹11,79,300**).
 
 ## Tools Used
-- **SQL** (Relational querying, CTEs, window functions, stored procedures)
-- **Microsoft Excel** (Data preparation)
-- **Microsoft Power BI** *(Planned next phase for interactive dashboard visualization)*
+- MySQL
+- MySQL Workbench
+- SQL
 
+## SQL Queries
+This project includes 12 SQL queries covering:
+- SELECT and WHERE
+- ORDER BY and BETWEEN
+- JOIN and GROUP BY
+- Aggregate Functions (COUNT, SUM)
+- HAVING
+- CTE and COALESCE
+- Stored Procedures
+- Window Functions (RANK)
+  
 ## Project Presentation
 View the full SQL queries, outputs, and slides here: [Accounts Receivable and Sales Analysis (PDF)](ACCOUNTS_RECEIVABLE_AND_SALES_ANALYSIS_SQL_project_corrected%20(1).pdf)
+
+## SQL Queries
+You can view all 12 SQL queries used in this project here:
+[View SQL Queries](./Accounts_Receivable_Sales_Analysis.sql)
